@@ -1,0 +1,8 @@
+There is a list of placeholder that can be used when executing a cmd : 
+<br>
+| Placeholders | Meaning |
+| --- | --- |
+| %pokemonname% | Return the translated pokemon name |
+| %pokemonabilitytranslated% | Return the translated pokemon ability name |
+| %pokemonabilityname% | Return the english pokemon ability name |
+| %ivspercent% | Return the IVs % of the pokemon |

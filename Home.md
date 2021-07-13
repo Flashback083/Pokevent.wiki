@@ -1,5 +1,8 @@
 Welcome to the Pokevent wiki!
-<br>You can check more info to the right of this page !
+<br>This lightweight plugin allows you to send multiples commands on somes Pixelmon Events based on specs ! 
+<br>For example, you can give Poké$ or token for capture/kill a specific pokemon or Trainer !
+<br>Its also support random chance !
+<br>I recommand to use FlashSpec to get more customization !
 <br>There is the list of events supported by the plugin for latest version (2.1) : 
 - Capture (Start/Fail/Success)
 - Beat a wild pokemon

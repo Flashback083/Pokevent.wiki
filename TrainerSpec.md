@@ -5,6 +5,9 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | --- | --- | --- |
 | uuid:[UUID] | uuid:79568a0e-ef4a-4e23-8fc0-934b83898d41 | Add this in trainerspec config to execute the cmd only if the trainer uuid match with the one you want! |
 | name:[NAME] | name:Flashback083 | Will execute the cmd if the Trainer name match with the one specified |
+| lvl:X | lvl:5 | Will execute the cmd if the trainer level equal 5 |
+| lvl:>X | lvl:>50 | Will execute the cmd if the trainer level is > to 50 |
+| lvl:<X | lvl:<15 | Will execute the cmd if the trainer level is < to 15 |
 
 <br>APPLY : 
 | Spec | Example | Meaning |

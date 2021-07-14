@@ -1,4 +1,4 @@
-There is a list of placeholder that can be used when executing a cmd (only on trainer event) : 
+There is a list of placeholder that can be used when executing a cmd (only on trainer events) : 
 <br>
 | Placeholders | Meaning |
 | --- | --- |

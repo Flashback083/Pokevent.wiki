@@ -9,3 +9,5 @@ Welcome to the Pokevent wiki!
 - Beat a trainer
 - Hatch an egg
 - Start battle with a wild pokemon
+- When a Wild pokemon spawn
+- When a pokemon level UP

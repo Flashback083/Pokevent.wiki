@@ -1,0 +1,7 @@
+This plugin allow people to run CMD on event but not only that !
+<br>Its possible to change somes info of a trainer, player & pokemon !
+<br>You just need to change the beginning of the cmd, example : 
+<br>`"broadcast %playername% captured/killed a %pokemonname%"` will execute the command by the console
+<br>But you can also do : 
+<br>`"pokespec shiny"` by doing this, the pokemon concernde by the event will become Shiny ! (You can use any pokemon spec)
+<br>And you can also use `playerspec` & `trainerspec` to do same, only on what the plugin add

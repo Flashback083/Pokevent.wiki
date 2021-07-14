@@ -11,3 +11,11 @@ Welcome to the Pokevent wiki!
 - Start battle with a wild pokemon
 - When a Wild pokemon spawn
 - When a pokemon level UP
+
+<br>Idea of what is can be used : 
+- Chroma charm
+- Broadcast pixelmon
+- Reward item
+- Any pokemon boost (HA for example)
+- Reward based on the player rank
+- Display a message to a player with pokemon's info

@@ -5,3 +5,5 @@ This plugin allow people to run CMD on event but not only that !
 <br>But you can also do : 
 <br>`"pokespec shiny"` by doing this, the pokemon concerned by the event will become Shiny ! (You can use any pokemon spec)
 <br>And you can also use [playerspec](https://github.com/Flashback083/Pokevent/wiki/PlayerSpec) & [trainerspec](https://github.com/Flashback083/Pokevent/wiki/TrainerSpec) to do same, only on what the plugin add
+<br><br>List of others applySpec feature : 
+- msgplayer (will send a message to the player directly)

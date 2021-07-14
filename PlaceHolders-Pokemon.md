@@ -1,4 +1,4 @@
-There is a list of placeholder that can be used when executing a cmd : 
+There is a list of placeholder that can be used when executing a cmd (only on pokemon events) : 
 <br>
 | Placeholders | Meaning |
 | --- | --- |

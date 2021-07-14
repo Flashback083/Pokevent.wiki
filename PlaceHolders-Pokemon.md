@@ -6,3 +6,5 @@ There is a list of placeholder that can be used when executing a cmd (only on po
 | %pokemonabilitytranslated% | Return the translated pokemon ability name |
 | %pokemonabilityname% | Return the english pokemon ability name |
 | %ivspercent% | Return the IVs % of the pokemon |
+| %nature% | Return the english name of the nature |
+| %naturetranslated% | Return the translated name of the nature |

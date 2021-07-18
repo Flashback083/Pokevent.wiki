@@ -19,3 +19,4 @@ Welcome to the Pokevent wiki!
 - Any pokemon boost (HA for example)
 - Reward based on the player rank
 - Display a message to a player with pokemon's info
+- Send a message when an egg is made by ranch

@@ -11,7 +11,7 @@ Welcome to the Pokevent wiki!
 - Start battle with a wild pokemon
 - When a Wild pokemon spawn
 - When a pokemon level UP
-- When an egg is made by 2 pokemons
+- When an egg is made by 2 pokemons in ranch
 
 <br>Idea of what is can be used : 
 - Chroma charm

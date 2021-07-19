@@ -8,3 +8,5 @@ There is a list of placeholder that can be used when executing a cmd (only on po
 | %ivspercent% | Return the IVs % of the pokemon |
 | %nature% | Return the english name of the nature |
 | %naturetranslated% | Return the translated name of the nature |
+| %originaltrainer% | Return the original trainer name if there is one, else an empty string |
+| %pokelevel% | Return the pokemon level |

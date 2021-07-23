@@ -8,6 +8,9 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | lvl:X | lvl:5 | Will execute the cmd if the trainer level equal 5 |
 | lvl:>X | lvl:>50 | Will execute the cmd if the trainer level is > to 50 |
 | lvl:<X | lvl:<15 | Will execute the cmd if the trainer level is < to 15 |
+| dim:X | dim:0 | Will execute if the trainer is in the dimension 0 |
+| dimname:[NAME] | dimname:world | Will execute if the trainer is in the world called "world" |
+
 
 <br>APPLY : 
 | Spec | Example | Meaning |

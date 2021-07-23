@@ -7,3 +7,5 @@ This plugin allow people to run CMD on event but not only that !
 <br>And you can also use [playerspec](https://github.com/Flashback083/Pokevent/wiki/PlayerSpec) & [trainerspec](https://github.com/Flashback083/Pokevent/wiki/TrainerSpec) to do same, only on what the plugin add
 <br><br>List of others applySpec feature : 
 - msgplayer (will send a message to the player directly)
+- sout (will print a message in the console)
+- cancel (will cancel the event, not all are compatible)

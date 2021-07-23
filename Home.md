@@ -12,6 +12,10 @@ Welcome to the Pokevent wiki!
 - When a Wild pokemon spawn
 - When a pokemon level UP
 - When an egg is made by 2 pokemons in ranch
+- When an Evole is finished
+- When player lost to Trainer
+- When player hook a pokemon with a rod
+- When a Pixelmon Advancement is made
 
 <br>Idea of what is can be used : 
 - Chroma charm

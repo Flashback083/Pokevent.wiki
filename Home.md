@@ -17,7 +17,7 @@ Welcome to the Pokevent wiki!
 - When player hook a pokemon with a rod
 - When a Pixelmon Advancement is made
 
-<br>Idea of what is can be used : 
+<br>Idea of what it can be used : 
 - Chroma charm
 - Broadcast pixelmon
 - Reward item

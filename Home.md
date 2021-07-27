@@ -16,6 +16,8 @@ Welcome to the Pokevent wiki!
 - When player lost to Trainer
 - When player hook a pokemon with a rod
 - When a Pixelmon Advancement is made
+- When a player release pokemon from PC
+- When an egg is collected from a Ranch
 
 <br>Idea of what it can be used : 
 - Chroma charm

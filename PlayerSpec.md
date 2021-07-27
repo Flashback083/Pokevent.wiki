@@ -8,6 +8,7 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | perm:[PERM] | perm:this.permission | Will execute the cmd if the player have the permission, can be used multiple times to check multiple permission. Add a `!` before the perm will return prevent the cmd to be executed if the player have the permission |
 | dim:X | dim:0 | Will execute if the player is in the dimension 0 |
 | dimname:[NAME] | dimname:world | Will execute if the player is in the world called "world" |
+| biomename:[NAME] | biomename:Plains | Will execute if the player is in the biome called "Plains". For space name use "_" |
 
 <br>APPLY : 
 NOT YET

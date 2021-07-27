@@ -6,3 +6,4 @@ There is a list of placeholder that can be used when executing a cmd when a play
 | %traineruuid% | Return the player UUID |
 | %playeruuid% | Return the player world name location |
 | %dim% | Return the player world id location |
+| %biomename% | Return the player biome name |

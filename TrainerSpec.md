@@ -19,3 +19,4 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | lvl:X | lvl:5 | Set the trainer level to 5 |
 | lvl:+X | lvl:+3 | Add 5 lvl to the trainer |
 | lvl:-X | lvl:-2 | Remove 2 lvl the trainer |
+| setDead | setDead | Delete the trainer |

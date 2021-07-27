@@ -11,6 +11,8 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | dim:X | dim:0 | Will execute if the trainer is in the dimension 0 |
 | dimname:[NAME] | dimname:world | Will execute if the trainer is in the world called "world" |
 | biomename:[NAME] | biomename:Plains | Will execute if the trainer is in the biome called "Plains". For space name use "_" |
+| bossmode:X | bossmode:1 | Will execute if the trainer boss mode = 1 |
+| encountermode:X | encountermode:1 | Will execute if the trainer encounter mode = 1 |
 
 
 <br>APPLY : 

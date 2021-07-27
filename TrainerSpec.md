@@ -10,6 +10,7 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | lvl:<X | lvl:<15 | Will execute the cmd if the trainer level is < to 15 |
 | dim:X | dim:0 | Will execute if the trainer is in the dimension 0 |
 | dimname:[NAME] | dimname:world | Will execute if the trainer is in the world called "world" |
+| biomename:[NAME] | biomename:Plains | Will execute if the trainer is in the biome called "Plains". For space name use "_" |
 
 
 <br>APPLY : 

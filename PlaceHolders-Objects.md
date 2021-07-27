@@ -3,5 +3,6 @@ There is a list of placeholder that can be used when executing a cmd (only for s
 | Placeholders | Meaning |
 | --- | --- |
 | %advancementid% | Return the advancement ID |
-| %advancementnameuncolored% | Return the advancement name unformatted |
+| %day% | Return the advancement name unformatted |
 | %advancementnamecolored% | Return the advancement name formatted |
+| %day% & %month% & %year% & %hour% & %minute% & %second% | For each placeholder, return the current date |

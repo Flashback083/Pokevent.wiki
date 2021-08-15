@@ -4,6 +4,7 @@ Welcome to the Pokevent wiki!
 <br>Its also support random chance !
 <br>I recommand to use FlashSpec to get more customization !
 <br>There is the list of events supported by the plugin for latest version : 
+<br>`Pixelmon`
 - Capture (Start/Fail/Success)
 - Beat a wild pokemon
 - Beat a trainer
@@ -18,6 +19,10 @@ Welcome to the Pokevent wiki!
 - When a Pixelmon Advancement is made
 - When a player release pokemon from PC
 - When an egg is collected from a Ranch
+
+<br>`Minecraft`
+- When a MinecraftAdvancement is made
+- When a player break a block
 
 <br>Idea of what it can be used : 
 - Chroma charm

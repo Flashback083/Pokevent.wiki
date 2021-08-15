@@ -30,6 +30,7 @@ Welcome to the Pokevent wiki!
 - Chroma charm
 - Broadcast pixelmon
 - Reward item
+- A basic Sell To Server system
 - Any pokemon boost (HA for example)
 - Reward based on the player rank
 - Display a message to a player with pokemon's info

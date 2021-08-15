@@ -1,5 +1,5 @@
 Welcome to the Pokevent wiki!
-<br>This lightweight plugin allows you to send multiples commands on somes Pixelmon Events based on specs ! 
+<br>This plugin allows you to do somes actions on somes Pixelmon & Minecraft Events based on specs (Pokemon one & custom spec for the plugin) ! 
 <br>For example, you can give Poké$ or token for capture/kill a specific pokemon or Trainer !
 <br>Its also support random chance !
 <br>Price : 25€ (Contact me in discord to buy it : Flashback083#1995 or join my [dev discord](https://discord.gg/BhWFTPd))

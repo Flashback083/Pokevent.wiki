@@ -11,4 +11,6 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | biomename:[NAME] | biomename:Plains | Will execute if the player is in the biome called "Plains". For space name use "_" |
 
 <br>APPLY : 
-NOT YET
+| Spec | Example | Meaning |
+| --- | --- | --- |
+| changeMoney:[Money] | changeMoney:5 | Add 5 P$ to the player bank |

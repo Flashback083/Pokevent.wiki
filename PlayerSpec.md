@@ -9,6 +9,7 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | dim:X | dim:0 | Will execute if the player is in the dimension 0 |
 | dimname:[NAME] | dimname:world | Will execute if the player is in the world called "world" |
 | biomename:[NAME] | biomename:Plains | Will execute if the player is in the biome called "Plains". For space name use "_" |
+| haveMoney:[MONEY] | haveMoney:5000 | Will execute if the player have at least 5000P$ |
 
 <br>APPLY : 
 | Spec | Example | Meaning |

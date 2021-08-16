@@ -36,3 +36,4 @@ Welcome to the Pokevent wiki!
 - Display a message to a player with pokemon's info
 - Send a message when an egg is made by ranch
 - Can be a forge alternative to [Pixelmoney](https://forums.spongepowered.org/t/pixelmon-pixelmoney-api-5-6-7-2-2-0/18975/7)
+- Log what player break

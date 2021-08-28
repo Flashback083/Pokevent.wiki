@@ -21,6 +21,7 @@ Welcome to the Pokevent wiki!
 - When a Pixelmon Advancement is made
 - When a player release pokemon from PC
 - When an egg is collected from a Ranch
+- When a wild trainer spawn because of a player
 
 <br>`Minecraft`
 - When a MinecraftAdvancement is made

@@ -25,6 +25,7 @@ Welcome to the Pokevent wiki!
 <br>`Minecraft`
 - When a MinecraftAdvancement is made
 - When a player break a block
+- When server start
 
 <br>Idea of what it can be used : 
 - Chroma charm

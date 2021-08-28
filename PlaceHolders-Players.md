@@ -3,8 +3,12 @@ There is a list of placeholder that can be used when executing a cmd when a play
 | Placeholders | Meaning |
 | --- | --- |
 | %playername% | Return the player name |
-| %traineruuid% | Return the player UUID |
-| %playeruuid% | Return the player world name location |
-| %dim% | Return the player world id location |
-| %biomename% | Return the player biome name |
-| %money% | Return the player money |
+| %playername% | Return the player UUID |
+| %playerdimname% | Return the player world name location |
+| %playerdim% | Return the player world id location |
+| %playerbiomename% | Return the player biome name |
+| %playermoney% | Return the player money |
+| %playeraverageteamlevel% | Return the player average of the team |
+| %playerlowestteamlevel% | Return the player's poke lvl that have the lowest |
+| %playerhighestteamlevel% | Return the player's poke lvl that have the highest |
+| scoreFromObjective: | Return the player score from the specified objective |

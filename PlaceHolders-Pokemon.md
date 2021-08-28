@@ -10,4 +10,5 @@ There is a list of placeholder that can be used when executing a cmd (only on po
 | %naturetranslated% | Return the translated name of the nature |
 | %originaltrainer% | Return the original trainer name if there is one, else an empty string |
 | %pokelevel% | Return the pokemon level |
-| %biomename% | Return the pokemon biome name |
+| %pokebiomename% | Return the pokemon biome name |
+| %bosstier% | Return the pokemon boss index if boss, else 0 |

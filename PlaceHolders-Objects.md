@@ -6,3 +6,5 @@ There is a list of placeholder that can be used when executing a cmd (only for s
 | %day% | Return the advancement name unformatted |
 | %advancementnamecolored% | Return the advancement name formatted |
 | %day% & %month% & %year% & %hour% & %minute% & %second% | For each placeholder, return the current date |
+| %blocknameid% | Return the block id of the block concerned by the event |
+| %blockposX% & %blockposY% & %blockposZ% | For each placeholder, return the current position of the block concerned by the event |

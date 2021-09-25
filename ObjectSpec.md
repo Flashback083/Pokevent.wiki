@@ -7,6 +7,11 @@ Like PlayerSpec & TrainerSpec, ObjectSpec is a special thing that allow checking
 | date:>[dateinms] | date:>1627422165054 | Will execute the cmd if the date if after to Tue Jul 27 2021 23:42:45  |
 | date:<[dateinms] | date:<1627422165054 | Will execute the cmd if the date if before to Tue Jul 27 2021 23:42:45  |
 | isBlock:[name] | isBlock:minecraft:log | Will execute the cmd if the block event is matching with a Log |
+| dayofweek:[name] | dayofweek:Monday | Will execute the cmd only if its Monday |
+| isItemID:[name] | isItemID:minecraft:dirt | Will execute the cmd only if the itemstack concerned by the event is a dirt (can be the player hand item) |
+| isItemDisplayName:[name] | isItemDisplayName:§bMayo_Love | Will execute the cmd only if the itemstack concerned by the event has "&bMayo Love" as display name (can be the player hand item) |
+| isItemQuantity:[quantity] | isItemQuantity:20 | Will execute the cmd only if the quantity of the itemstack concerned by the event is equals or more than 20 (can be the player hand item) |
+| isItemQuantity:<[quantity] | isItemQuantity:<15 | Will execute the cmd only if the quantity of the itemstack concerned by the event is less than 15 (can be the player hand item) |
 
 <br>APPLY : 
 NOT YET

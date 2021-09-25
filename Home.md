@@ -30,7 +30,7 @@ Welcome to the Pokevent wiki!
 - When a player break a block
 - When server start
 - When a player execute a command
-- When aconsole execute a command
+- When the console execute a command
 - When a player logged into the server
 - When a player logged out of the server
 - When a player right click with an item in main hand

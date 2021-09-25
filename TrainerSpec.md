@@ -3,15 +3,15 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 <br>MATCH : 
 | Spec | Example | Meaning |
 | --- | --- | --- |
-| uuid:[UUID] | uuid:79568a0e-ef4a-4e23-8fc0-934b83898d41 | Add this in trainerspec config to execute the cmd only if the trainer uuid match with the one you want! |
-| name:[NAME] | name:Flashback083 | Will execute the cmd if the Trainer name match with the one specified |
+| traineruuid:[UUID] | traineruuid:79568a0e-ef4a-4e23-8fc0-934b83898d41 | Add this in trainerspec config to execute the cmd only if the trainer uuid match with the one you want! |
+| trainername:[NAME] | trainername:Flashback083 | Will execute the cmd if the Trainer name match with the one specified |
 | lvl:X | lvl:5 | Will execute the cmd if the trainer level equal 5 |
 | lvl:>X | lvl:>50 | Will execute the cmd if the trainer level is > to 50 |
 | lvl:<X | lvl:<15 | Will execute the cmd if the trainer level is < to 15 |
-| dim:X | dim:0 | Will execute if the trainer is in the dimension 0 |
-| dimname:[NAME] | dimname:world | Will execute if the trainer is in the world called "world" |
-| biomename:[NAME] | biomename:Plains | Will execute if the trainer is in the biome called "Plains". For space name use "_" |
-| bossmode:X | bossmode:1 | Will execute if the trainer boss mode = 1 |
+| trainerdim:X | trainerdim:0 | Will execute if the trainer is in the dimension 0 |
+| trainerdimname:[NAME] | trainerdimname:world | Will execute if the trainer is in the world called "world" |
+| trainerbiomename:[NAME] | trainerbiomename:Plains | Will execute if the trainer is in the biome called "Plains". For space name use "_" |
+| trainerbossmode:X | trainerbossmode:1 | Will execute if the trainer boss mode = 1 |
 | encountermode:X | encountermode:1 | Will execute if the trainer encounter mode = 1 |
 
 

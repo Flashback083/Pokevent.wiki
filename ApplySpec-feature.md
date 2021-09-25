@@ -9,3 +9,4 @@ This plugin allow people to run CMD on event but not only that !
 - msgplayer (will send a message to the player directly)
 - sout (will print a message in the console)
 - cancel (will cancel the event, not all are compatible)
+- mysql (will send a SQL query, use it like this : `mysql host database user password SQLCMD`, example : `mysql localhost mydb user pass DELETE * FROM tablename`) 

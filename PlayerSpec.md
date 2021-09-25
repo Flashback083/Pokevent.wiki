@@ -16,3 +16,4 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | Spec | Example | Meaning |
 | --- | --- | --- |
 | changeMoney:[Money] | changeMoney:5 | Add 5 P$ to the player bank |
+| decrStack:[Quantity] | decrStack:3 | Remove 3 of the current itemstack player have in the hand |

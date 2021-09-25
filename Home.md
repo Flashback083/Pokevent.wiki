@@ -22,11 +22,18 @@ Welcome to the Pokevent wiki!
 - When a player release pokemon from PC
 - When an egg is collected from a Ranch
 - When a wild trainer spawn because of a player
+- When a player's empty ball touch something
+- When a player's ball (with pokemon inside) touch something
 
 <br>`Minecraft`
 - When a MinecraftAdvancement is made
 - When a player break a block
 - When server start
+- When a player execute a command
+- When aconsole execute a command
+- When a player logged into the server
+- When a player logged out of the server
+- When a player right click with an item in main hand
 
 <br>Idea of what it can be used : 
 - Chroma charm

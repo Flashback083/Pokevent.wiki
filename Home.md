@@ -47,3 +47,4 @@ Welcome to the Pokevent wiki!
 - Can be a forge alternative to [Pixelmoney](https://forums.spongepowered.org/t/pixelmon-pixelmoney-api-5-6-7-2-2-0/18975/7)
 - Log what player break
 - Command on Items
+- Trade item for something else

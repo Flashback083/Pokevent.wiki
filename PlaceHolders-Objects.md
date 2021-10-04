@@ -3,7 +3,7 @@ There is a list of placeholder that can be used when executing a cmd (only for s
 | Placeholders | Meaning |
 | --- | --- |
 | %advancementid% | Return the advancement ID |
-| %day% | Return the advancement name unformatted |
+| %advancementnameuncolored% | Return the advancement name unformatted |
 | %advancementnamecolored% | Return the advancement name formatted |
 | %day% & %month% & %year% & %hour% & %minute% & %second% | For each placeholder, return the current date |
 | %blocknameid% | Return the block id of the block concerned by the event |

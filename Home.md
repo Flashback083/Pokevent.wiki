@@ -48,3 +48,4 @@ Welcome to the Pokevent wiki!
 - Log what player break
 - Command on Items
 - Trade item for something else
+- Breeding Egg notifier

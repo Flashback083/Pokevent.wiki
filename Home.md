@@ -35,6 +35,9 @@ Welcome to the Pokevent wiki!
 - When a player logged out of the server
 - When a player right click with an item in main hand
 
+<br>`Sponge`
+- When a sponge command is executed by the player
+
 <br>Idea of what it can be used : 
 - Chroma charm
 - Broadcast pixelmon
@@ -49,3 +52,4 @@ Welcome to the Pokevent wiki!
 - Command on Items
 - Trade item for something else
 - Breeding Egg notifier
+- Any discord log

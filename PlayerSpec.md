@@ -13,6 +13,7 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | haveMoney:<[MONEY] | haveMoney:<2000 | Will execute if the player have at less  than 2000P$ |
 | helditem:[itemid] | helditem:minecraft:dirt | Will execute if the player have in the hand a dirt |
 | scoreFromObjective:[objectiveName] | scoreFromObjective:DummyObj | Will execute if the player have enough points into that scoreboard objective |
+| isInLShowdownBattle | isInLShowdownBattle | Will execute if the player is in a [PixelmonShowdown battle](https://github.com/landonjw/PixelmonShowdown) |
 
 <br>APPLY : 
 | Spec | Example | Meaning |

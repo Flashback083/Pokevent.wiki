@@ -12,7 +12,9 @@ Like PlayerSpec & TrainerSpec, ObjectSpec is a special thing that allow checking
 | isItemDisplayName:[name] | isItemDisplayName:§bMayo_Love | Will execute the cmd only if the itemstack concerned by the event has "&bMayo Love" as display name (can be the player hand item) |
 | isItemQuantity:[quantity] | isItemQuantity:20 | Will execute the cmd only if the quantity of the itemstack concerned by the event is equals or more than 20 (can be the player hand item) |
 | isItemQuantity:<[quantity] | isItemQuantity:<15 | Will execute the cmd only if the quantity of the itemstack concerned by the event is less than 15 (can be the player hand item) |
-| PvPResult:win/lose | PvPResult:win | Will execute the cmd only if player win a pokemon pvp battle |
+| PvPResult:[win/lose] | PvPResult:win | Will execute the cmd only if player win a pokemon pvp battle |
+| isCommandName:[name] | isCommandName:ivs | Will execute the cmd if player execute the /ivs command |
+| isSpongeCommandName:[name] | isSpongeCommandName:showdown | Will execute the cmd if player execute the /showdown command |
 
 <br>APPLY : 
 NOT YET

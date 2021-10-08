@@ -10,7 +10,9 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | dimname:[NAME] | dimname:world | Will execute if the player is in the world called "world" |
 | biomename:[NAME] | biomename:Plains | Will execute if the player is in the biome called "Plains". For space name use "_" |
 | haveMoney:[MONEY] | haveMoney:5000 | Will execute if the player have at least 5000P$ |
+| haveMoney:<[MONEY] | haveMoney:<2000 | Will execute if the player have at less  than 2000P$ |
 | helditem:[itemid] | helditem:minecraft:dirt | Will execute if the player have in the hand a dirt |
+| scoreFromObjective:[objectiveName] | scoreFromObjective:DummyObj | Will execute if the player have enough points into that scoreboard objective |
 
 <br>APPLY : 
 | Spec | Example | Meaning |

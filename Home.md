@@ -24,6 +24,7 @@ Welcome to the Pokevent wiki!
 - When a wild trainer spawn because of a player
 - When a player's empty ball touch something
 - When a player's ball (with pokemon inside) touch something
+- When a pvp pokemon battle end
 
 <br>`Minecraft`
 - When a MinecraftAdvancement is made

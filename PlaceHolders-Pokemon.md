@@ -12,3 +12,4 @@ There is a list of placeholder that can be used when executing a cmd (only on po
 | %pokelevel% | Return the pokemon level |
 | %pokebiomename% | Return the pokemon biome name |
 | %bosstier% | Return the pokemon boss index if boss, else 0 |
+| %bossextralevels% | Return the pokemon boss bonus level |

@@ -11,4 +11,4 @@ This plugin allow people to run CMD on event but not only that !
 - cancel (will cancel the event, not all are compatible)
 - mysql (will send a SQL query, use it like this : `mysql host database user password SQLCMD`, example : `mysql localhost mydb user pass DELETE * FROM tablename`) 
 - discordwh (will send a discord message through webhook, example : `discordwh https://discord.com/api/webhooks/XXX/XXX Hi its my log message!`)
-- executefor (will execute a CMD for all players which match with the player spec, example : `executefor perm:group.mod;tell Hi %playername%, Im a mod !`
+- executefor (will execute a CMD for all players which match with the player spec, example : `executefor perm:group.mod;tell Hi %playername%, Im a mod !`)

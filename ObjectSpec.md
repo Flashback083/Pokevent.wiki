@@ -16,6 +16,7 @@ Like PlayerSpec & TrainerSpec, ObjectSpec is a special thing that allow checking
 | isCommandName:[name] | isCommandName:ivs | Will execute the cmd if player execute the /ivs command |
 | isSpongeCommandName:[name] | isSpongeCommandName:showdown | Will execute the cmd if player execute the /showdown command |
 | -nogui | -nogui | Will execute the cmd after the gui is closed on somes pixelmon events |
+| ReceiveType:[name] | ReceiveType:Starter | Will execute the cmd if the received type is from starter selection (others are : Christmas, Command, Evolution, Fossil, PokeBall, Starter, SelectPokemon, Trade, Custom) |
 
 <br>APPLY : 
 NOT YET

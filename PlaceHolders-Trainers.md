@@ -13,3 +13,5 @@ There is a list of placeholder that can be used when executing a cmd (only on tr
 | %trainerlowestteamlevel% | Return the trainer's poke lvl that have the lowest |
 | %trainerhighestteamlevel% | Return the trainer's poke lvl that have the highest |
 | %trainerlevel% | Return the trainer level |
+| %trainermoney% | Return the trainer win money |
+| %trainermoneyflash% | Return the trainer win money if using FlashPlus method |

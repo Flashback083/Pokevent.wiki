@@ -14,6 +14,10 @@ For this plugin, i decided to create a PlayerSpec system, its like the pokemon o
 | helditem:[itemid] | helditem:minecraft:dirt | Will execute if the player have in the hand a dirt |
 | scoreFromObjective:[objectiveName] | scoreFromObjective:DummyObj | Will execute if the player have enough points into that scoreboard objective |
 | isInLShowdownBattle | isInLShowdownBattle | Will execute if the player is in a [PixelmonShowdown battle](https://github.com/landonjw/PixelmonShowdown) |
+| posX:X | posX:<10 | Will execute if the player is in the position X less than 10 |
+| posY:X | posY:20 | Will execute if the player is in the position Y = 20 |
+| posZ:X | posZ:>50 | Will execute if the player is in the position Z is greater than 50 |
+
 
 <br>APPLY : 
 | Spec | Example | Meaning |

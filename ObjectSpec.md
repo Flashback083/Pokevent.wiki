@@ -15,6 +15,7 @@ Like PlayerSpec & TrainerSpec, ObjectSpec is a special thing that allow checking
 | PvPResult:[win/lose] | PvPResult:win | Will execute the cmd only if player win a pokemon pvp battle |
 | isCommandName:[name] | isCommandName:ivs | Will execute the cmd if player execute the /ivs command |
 | isSpongeCommandName:[name] | isSpongeCommandName:showdown | Will execute the cmd if player execute the /showdown command |
+| -nogui | -nogui | Will execute the cmd after the gui is closed on somes pixelmon events |
 
 <br>APPLY : 
 NOT YET

@@ -12,3 +12,6 @@ There is a list of placeholder that can be used when executing a cmd when a play
 | %playerlowestteamlevel% | Return the player's poke lvl that have the lowest |
 | %playerhighestteamlevel% | Return the player's poke lvl that have the highest |
 | scoreFromObjective: | Return the player score from the specified objective |
+| %playerposX% | Return the player X position |
+| %playerposY% | Return the player Y position |
+| %playerposZ% | Return the player Z position |

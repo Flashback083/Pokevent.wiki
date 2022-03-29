@@ -22,3 +22,7 @@ For this plugin, i decided to create a TrainerSpec system, its like the pokemon 
 | lvl:+X | lvl:+3 | Add 5 lvl to the trainer |
 | lvl:-X | lvl:-2 | Remove 2 lvl the trainer |
 | setDead | setDead | Delete the trainer |
+| trainerbossmode:X | trainerbossmode:2 | Set bossmode to 2 |
+| trainerbossmode:+X | trainerbossmode:+1 | Set bossmode to current bossmode + 1 |
+| trainerbossmode:-X | trainerbossmode:-3 | Set bossmode to current bossmode - 3 |
+| battleType:X | battleType:Single | Set the trainer battle type to Single (Double is also possible) |

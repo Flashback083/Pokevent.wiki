@@ -25,10 +25,15 @@ Welcome to the Pokevent wiki!
 - When a player's empty ball touch something
 - When a player's ball (with pokemon inside) touch something
 - When a pvp pokemon battle end
+- When Player vs Trainer battle start
+- When Player vs Player battle start
+- When player lost to a wild pokemon
+- When player received a pokemon
 
 <br>`Minecraft`
 - When a MinecraftAdvancement is made
 - When a player break a block
+- When a player place a block
 - When server start
 - When a player execute a command
 - When the console execute a command

@@ -13,3 +13,9 @@ There is a list of placeholder that can be used when executing a cmd (only on po
 | %pokebiomename% | Return the pokemon biome name |
 | %bosstier% | Return the pokemon boss index if boss, else 0 |
 | %bossextralevels% | Return the pokemon boss bonus level |
+| %pokeivhp% | Return the pokemon IV HP |
+| %pokeivatk% | Return the pokemon IV Atk |
+| %pokeivdef% | Return the pokemon IV Def |
+| %pokeivspeatk% | Return the pokemon IV Spe Atk |
+| %pokeivspedef% | Return the pokemon IV Spe Def |
+| %pokeivspeed% | Return the pokemon IV Speed |

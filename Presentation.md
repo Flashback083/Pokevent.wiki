@@ -1,10 +1,13 @@
-Welcome to the Pokevent wiki!
-<br>This plugin allows you to do somes actions on somes Pixelmon & Minecraft Events based on specs (Pokemon one & custom spec for the plugin) ! 
-<br>For example, you can give Poké$ or token for capture/kill a specific pokemon or Trainer !
+<p align="center"> Welcome to the Pokevent wiki!</p>
+<br>This forge server sidemod allows you to do somes specifics action on multiple Pixelmon & Minecraft Events based on a "spec" system.
+<br>Specs are caracteristic of a pokemon, player, or else.
+<br>
+<br>For example, you can give PokéDollars for capture/kill a specific pokemon or Trainer !
 <br>You can also edit a pokemon directly through the plugin ! (Wanna made a chroma charm system based on the player permission ? You can !)
 <br>Its also support random chance !
 <br>Price : 25€ (Contact me in discord to buy it : Flashback083#1995 or join my [dev discord](https://discord.gg/BhWFTPd))
-<br>I recommand to use FlashSpec to get more customization !
+<br>
+<br>I recommand to use [FlashSpec](https://github.com/Flashback083/FlashSpec) to get more customization !
 <br>There is the list of events supported by the plugin for latest version : 
 <br>`Pixelmon`
 - Capture (Start/Fail/Success)
